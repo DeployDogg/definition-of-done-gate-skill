@@ -1,9 +1,9 @@
 # Definition of Done (DoD) Completion Gate Skill
 
 ## Overview
-The **Definition of Done Completion Gate** skill ensures that no task or task list is marked as complete prematurely.
+The Definition of Done (DoD) Completion Gate prevents premature task termination. It mandates rigorous validation against acceptance criteria before a task is marked resolved.
 
-## Key Features
-- Enforces strict verification of all acceptance criteria and Definition of Done (DoD).
-- Prevents stopping with partial implementations, stubs, or unverified changes.
-- Requires running tests, runtime checks, and confirming real artifact states before finalization.
+## Core Rules
+- Enforces strict verification of all technical deliverables, tests, and runtime checks.
+- Prohibits completion based on stubs, unverified changes, or partial implementations.
+- Requires explicit evidence of functional correctness prior to closure.
