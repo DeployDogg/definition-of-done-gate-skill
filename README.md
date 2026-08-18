@@ -1,9 +1,9 @@
-# DoD Completion Gate Skill - README
+# Definition of Done (DoD) Completion Gate Skill
 
-## Что это и зачем нужно?
-Скилл **dod-completion-gate** (Definition of Done Completion Gate) гарантирует, что ни одна задача не будет завершена преждевременно.
+## Overview
+The **Definition of Done Completion Gate** skill ensures that no task or task list is marked as complete prematurely.
 
-## Зачем нужен?
-- Проверяет все принятые задачи и критерии приемки перед выдачей финального ответа.
-- Запрещает останавливаться на полпути, оставляя тесты, проверки в рантайме или фиксацию незавершенными.
-- Требует доводить каждую принятую фичу или багфикс до полностью проверенного и рабочее состояние.
+## Key Features
+- Enforces strict verification of all acceptance criteria and Definition of Done (DoD).
+- Prevents stopping with partial implementations, stubs, or unverified changes.
+- Requires running tests, runtime checks, and confirming real artifact states before finalization.
